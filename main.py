@@ -2,24 +2,20 @@
 """Your Game Character's One-Line Yelp Review of How You Play.
 
 Writes one line, at most 199 characters, to /output/entry.txt:
-a Yelp-style review spoken by the game character, rating the
-player who controls them.
+a Yelp-style review spoken by the game character itself.
 """
 
-# Revised: two stars, not one, because the paladin still shows up;
-# three concrete player habits (same spike trap, mid-boss texts,
-# potions hoarded 'for later') so the funeral turn is earned.
 LINE = (
-    "★★☆☆☆ Twelve years a level-80 paladin and he still walks me "
-    "into the same spike trap, pauses mid-boss to answer texts, "
-    "and saves every health potion 'for later' — later is my "
-    "funeral."
+    "★☆☆☆☆ He hoards 99 elixirs 'for the final boss,' then lets "
+    "a tutorial slime kill me because healing felt wasteful — "
+    "I respawn, he calls it a strategy."
 )
 
 import os
 
 
 def main() -> None:
+    # Revised: validate the gate (1-199 chars, single line) before writing.
     text = LINE.strip()
     assert 1 <= len(text) <= 199, f"line is {len(text)} chars"
     assert "\n" not in text

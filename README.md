@@ -8,7 +8,7 @@ Entry for the make.fun bounty
 [u-azazex-your-game-character-s-one-line-yelp-review-d1c01153](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
 `main.py` (Python 3.13, standard library only) writes one line —
-the paladin's two-star Yelp review of the player controlling him, 183 characters —
+the character's one-star Yelp review of the player controlling him, 150 characters —
 to `/output/entry.txt`.
 
 Run it:
