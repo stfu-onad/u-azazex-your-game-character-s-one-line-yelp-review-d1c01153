@@ -2,19 +2,20 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/stfu-onad/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/stfu-onad/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-# Your Game Character's One-Line Yelp Review of How You Play
+# The Avatar Files Its Complaint
 
-Entry for the make.fun bounty
-[u-azazex-your-game-character-s-one-line-yelp-review-d1c01153](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+A tiny Python program with a single job: let the hero speak.
 
-`main.py` (Python 3.13, standard library only) writes one line —
-the character's one-star Yelp review of the player controlling him, 150 characters —
-to `/output/entry.txt`.
+The player hoards potions for a boss that never gets fought,
+then watches a tutorial slime finish the job. This entry hands
+the microphone to the character, who rates the human one star
+and itemises the evidence in 150 characters.
 
-Run it:
+How it works:
 
-```sh
-python3 main.py
-```
+- `main.py` holds the review text as a constant.
+- A gate check enforces the one-line, 199-character limit.
+- The line lands in `/output/entry.txt`, UTF-8, no trailing fuss.
 
-Then read `/output/entry.txt`.
+No dependencies beyond the Python 3.13 standard library.
+Run `python3 main.py` and read the verdict.
